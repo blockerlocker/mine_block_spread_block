@@ -1,5 +1,5 @@
 # Detect if player has mined block and run function function
-execute if predicate bldp:mined_block run function when_block_mined:player/mined_block
+execute if predicate blpack:mined_block run function when_block_mined:player/mined_block
 
 # Mark the block the player is currently looking at
 function iris:get_target

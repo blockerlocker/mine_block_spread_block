@@ -1,8 +1,8 @@
 {
     "values": [
-        "#bldp:load",
+        "#blpack:load",
         "iris:setup/load",
-        "when_block_mined:load",
-        "mine_block_spread_block:load"
+        "mine_block_spread_block:load",
+        "when_block_mined:load"
     ]
 }
